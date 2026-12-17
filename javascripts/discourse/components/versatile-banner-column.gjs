@@ -1,7 +1,7 @@
 import Component from "@glimmer/component";
-import { or } from "truth-helpers";
+import { htmlSafe } from "@ember/template";
 import icon from "discourse/helpers/d-icon";
-import htmlSafe from "discourse/helpers/html-safe";
+import { or } from "discourse/truth-helpers";
 
 export default class VersatileBannerColumn extends Component {
   get isHttpLink() {
